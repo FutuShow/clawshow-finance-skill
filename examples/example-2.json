@@ -1,0 +1,15 @@
+{
+  "task": "extract_finance_fields",
+  "input": {
+    "document_text": "Invoice Number: INV-1048\nVendor: Northwind Office Supplies\nInvoice Date: 2026-03-20\nDue Date: 2026-04-03\nCurrency: USD\nTotal Amount: 482.00",
+    "fields_requested": [
+      "invoice_number",
+      "vendor_name",
+      "invoice_date",
+      "due_date",
+      "currency",
+      "total_amount"
+    ]
+  }
+}
+

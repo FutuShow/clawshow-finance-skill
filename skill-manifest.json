@@ -1,0 +1,80 @@
+{
+  "version": "0.1.0",
+  "skill_id": "clawshow.finance.starter",
+  "name": "ClawShow Finance Starter Skill",
+  "summary": "A narrow reference starter skill for classifying invoices, extracting a small set of finance document fields, and generating short follow-up summaries. Designed for curated discovery and OpenClaw-compatible hosts.",
+  "tasks_supported": [
+    "classify_invoice",
+    "extract_finance_fields",
+    "generate_followup_summary"
+  ],
+  "host_compatibility": [
+    {
+      "host": "OpenClaw",
+      "status": "compatible",
+      "notes": "Documentation-first starter skill with a small task surface, structured JSON examples, and no host-specific runtime dependency."
+    },
+    {
+      "host": "Generic JSON-capable AI host",
+      "status": "compatible",
+      "notes": "Usable by any host that can read the manifest and pass one task payload at a time."
+    }
+  ],
+  "install_method": {
+    "type": "manual",
+    "entrypoint": "docs/install.md",
+    "steps": [
+      "Clone the repository.",
+      "Review skill-manifest.json for supported tasks and compatibility.",
+      "Read docs/install.md and docs/invoke.md.",
+      "Register the skill in a curated discovery catalog or local host registry.",
+      "Use the examples in examples/ to validate invocation shape."
+    ],
+    "openclaw_compatible": true
+  },
+  "required_secrets": [],
+  "repo_url": "https://github.com/clawshow/clawshow-finance-skill",
+  "health_status": {
+    "status": "yellow",
+    "last_checked_at": "2026-03-28T00:00:00Z",
+    "notes": "Documentation-first MVP. Manifest, install docs, invoke docs, verify flow, and examples are present. Runtime implementation is not included yet."
+  },
+  "proof_links": [
+    {
+      "type": "usage",
+      "url": "./README.md",
+      "label": "Repository overview and scope"
+    },
+    {
+      "type": "usage",
+      "url": "./docs/install.md",
+      "label": "Install instructions"
+    },
+    {
+      "type": "usage",
+      "url": "./docs/invoke.md",
+      "label": "Invocation contract"
+    },
+    {
+      "type": "test",
+      "url": "./docs/verify.md",
+      "label": "Verification flow"
+    },
+    {
+      "type": "usage",
+      "url": "./docs/selection-guidelines.md",
+      "label": "AI selection guidelines"
+    },
+    {
+      "type": "usage",
+      "url": "./examples/example-1.json",
+      "label": "Invoice classification example"
+    },
+    {
+      "type": "usage",
+      "url": "./examples/example-2.json",
+      "label": "Finance field extraction example"
+    }
+  ]
+}
+

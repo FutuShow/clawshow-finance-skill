@@ -1,0 +1,16 @@
+{
+  "task": "classify_invoice",
+  "input": {
+    "document_text": "Invoice INV-1048 from Northwind Office Supplies. Bill to ClawShow Studio. Invoice date 2026-03-20. Due date 2026-04-03. Total due USD 482.00.",
+    "source_type": "invoice",
+    "allowed_labels": [
+      "vendor_invoice",
+      "customer_invoice",
+      "receipt",
+      "credit_note",
+      "statement",
+      "other"
+    ]
+  }
+}
+
