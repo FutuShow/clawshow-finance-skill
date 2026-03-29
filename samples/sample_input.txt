@@ -1,0 +1,19 @@
+Invoice from Acme Corp
+Invoice #: INV-2026-0421
+Date: March 15, 2026
+Due Date: April 14, 2026
+
+Bill To:
+ClawShow Inc.
+123 Main Street
+
+Services Rendered:
+- Software license renewal: $1,200.00
+- Support package (annual): $300.00
+
+Subtotal: $1,500.00
+Tax (8%): $120.00
+Total Due: USD 1,620.00
+
+Please remit payment by April 14, 2026.
+Bank transfer or check accepted.

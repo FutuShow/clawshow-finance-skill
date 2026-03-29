@@ -1,0 +1,7 @@
+{
+  "vendor": "Acme Corp",
+  "amount": 1620.00,
+  "currency": "USD",
+  "due_date": "2026-04-14",
+  "category_guess": "software"
+}

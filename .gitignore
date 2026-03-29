@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated runtime artifact — synced to site via update-proof-log.ps1
+proof_log.json
